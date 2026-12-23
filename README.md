@@ -1,90 +1,1087 @@
-<a name="top"></a>
-<img src="assets/divya.png" width="100%" alt="Divya Kadav | Linguist and translator · Computational linguistics, NLP and localization">
-<p align="center"><a href="https://sites.google.com/view/kadavdivya/home">Full portfolio ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/divyakadav">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="mailto:kadavdivya@gmail.com">kadavdivya@gmail.com</a></p>
-<p align="center"><a href="#work">Projects</a> · <a href="#lab">Language quiz</a> · <a href="#languages">Languages</a> · <a href="#background">Experience</a></p><p>I’m <strong>Divya Kadav</strong>, a linguist and German tutor based in Mumbai. I study how words change form and how translations carry meaning between languages. My work ranges from transcribing Ujoni Assamese speech to writing Python rules for Marathi verbs.</p>
-<a name="work"></a>
-<h2>Selected projects</h2>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,30:312E81,65:7C3AED,100:EC4899&height=220&section=header&text=Divya%20Kadav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Linguist%20%7C%20Translator%20%7C%20Language%20Researcher&descAlignY=60&descSize=18"/>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Computational+Linguistics+%26+Semantics;Japanese+%26+German+Language+Studies;Translation+%7C+Localization+%7C+Proofreading;Natural+Language+Processing;Corpus+Analysis+%26+Language+Documentation;Exploring+Language%2C+Meaning+%26+Technology)](https://git.io/typing-svg)
+
+<br>
+
+<a href="https://sites.google.com/view/kadavdivya/home">
+<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/divyakadav">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:kadavdivya@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+![Location](https://img.shields.io/badge/📍_Mumbai-India-0F766E?style=flat-square)
+![Languages](https://img.shields.io/badge/Languages-6-8B5CF6?style=flat-square)
+![Research](https://img.shields.io/badge/Research-Linguistics-EC4899?style=flat-square)
+![Education](https://img.shields.io/badge/Education-Postgraduate-0284C7?style=flat-square)
+
+<br>
+
+### Hello • Hallo • こんにちは • नमस्ते • नमस्कार • 你好
+
+</div>
+
+---
+
+<div align="center">
+
+### 🧭 Explore My Portfolio
+
+[👩🏻‍💻 About](#about) •
+[🎯 Expertise](#expertise) •
+[🚀 Projects](#projects) •
+[🌍 Languages](#languages) •
+[🛠️ Toolkit](#toolkit)
+
+[💼 Experience](#experience) •
+[🎓 Education](#education) •
+[🏆 Certifications](#certifications) •
+[🧩 Language Lab](#lab) •
+[📬 Contact](#contact)
+
+</div>
+
+---
+
+<a name="about"></a>
+
+## 👩🏻‍💻 About Me
+
+Hi, I'm **Divya Kadav**, a multilingual linguist, translator and language educator based in Mumbai, India.
+
+My academic background spans **Linguistics, English Literature, Translation Studies, Political Science and History**.
+
+I am particularly interested in how languages encode meaning, how linguistic structures differ across cultures and how computational methods can help us understand human communication.
+
+My work ranges from documenting Ujoni Assamese speech and developing Marathi morphological rules to evaluating machine translation and teaching German.
+
+> [!NOTE]
+> My primary interests lie at the intersection of computational linguistics, semantics, multilingual communication and language technology.
+
 <table>
-<tr><td width="50%" valign="top">
-<img src="assets/work-0.png" width="100%" alt="Fieldwork">
-<h3>Ujoni Assamese sound patterns</h3>
-<p><em>How do sounds change across related word forms?</em></p>
-<p>I spent 50+ hours documenting Ujoni Assamese in the field. I transcribed speech in IPA, annotated recordings in ELAN and used Praat for acoustic analysis.</p>
-<p><small>University of Mumbai · Jul–Dec 2024</small></p>
-<a href="https://docs.google.com/document/d/1u8j_PUA0JItv93jWMX2vnDbP1lLcfEfsAkBg-LBsjtQ/edit?usp=sharing">Read the research ↗</a>
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 Research Interests
+
+- Computational Linguistics
+- Lexical Semantics
+- Psycholinguistics
+- Forensic Linguistics
+- Morphology and Syntax
+- Phonetics and Phonology
+- Corpus Linguistics
+- Indian Language Technologies
+
 </td>
 <td width="50%" valign="top">
-<img src="assets/work-1.png" width="100%" alt="NLP evaluation">
-<h3>Human and machine translation</h3>
-<p><em>When does a translation sound fluent but change the meaning?</em></p>
-<p>I built a Python workflow using METEOR and BERTScore. I compared human and machine translations across literary, legal and political texts, and everyday conversations.</p>
-<p><small>University of Mumbai · Jan 2024–Apr 2025</small></p>
-<a href="https://docs.google.com/document/d/1dx31dwRaz05W4v9CDcatbkSxkVIHNpp1Gx-IeevGCpc/edit?usp=sharing">Read the research ↗</a>
-</td></tr>
-<tr><td width="50%" valign="top">
-<img src="assets/work-2.png" width="100%" alt="Morphology">
-<h3>Marathi word forms</h3>
-<p><em>Can one plural rule cover both मुलगा and पुस्तक?</em></p>
-<p>I wrote and tested Python functions for noun plurals and verb conjugations using dictionary entries and suffix rules. Compare मुलगा → मुलगे with पुस्तक → पुस्तके below.</p>
-<p><small>University of Mumbai · Mar–Apr 2024</small></p>
-<a href="#lab">Try a related example ↓</a>
+
+### 💡 Professional Interests
+
+- Translation and Localization
+- Linguistic Quality Assurance
+- AI Language Evaluation
+- Multilingual Data Annotation
+- German Language Operations
+- Japanese Language Support
+- Language Education
+- International Communication
+
 </td>
-<td width="50%" valign="top">
-<img src="assets/work-3.png" width="100%" alt="Translation">
-<h3>Hindi to English literary translation</h3>
-<p><em>How can a translator preserve the voice of a passage?</em></p>
-<p>I translated selected passages from <em>Our Source of Inspiration</em> by Rajkumar Yadav ‘Saras’. I reviewed word choices in context, checking both meaning and the rhythm of the English prose.</p>
-<p><small>IGNOU · Jun 2022–Apr 2023</small></p>
-<a href="#lab">Try a related example ↓</a>
-</td></tr>
+</tr>
 </table>
-<a name="lab"></a>
-<h2>Language lab</h2>
-<p>Pick an answer, then open the explanation. These are original practice examples inspired by my work.</p>
-<h3>1 · German</h3>
-<p>A colleague asks when you can meet. How would you say “I have time tomorrow”?</p>
-<p>A. Morgen ich habe Zeit.<br>B. Morgen habe ich Zeit.<br>C. Morgen habe Zeit ich.</p>
-<details><summary><strong>Reveal answer</strong></summary>
-<p><strong>B. Morgen habe ich Zeit.</strong> Morgen fills the first position. In a German main clause the finite verb habe comes second, followed here by ich.</p>
-</details><h3>2 · Marathi</h3>
-<p>मुलगा becomes मुलगे. Which form means “books” in the direct plural?</p>
-<p>A. पुस्तके<br>B. पुस्तकात<br>C. पुस्तकाचे</p>
-<details><summary><strong>Reveal answer</strong></summary>
-<p><strong>A. पुस्तके</strong> पुस्तक → पुस्तके adds ए to the stem. In मुलगा → मुलगे, the final आ changes to ए. The two nouns reach a similar ending by different routes.</p>
-</details><h3>3 · Semantics</h3>
-<p>“I saw her duck.” What makes this sentence ambiguous?</p>
-<p>A. Only the tense changes.<br>B. The speaker is unnamed.<br>C. Duck can name a bird or describe an action.</p>
-<details><summary><strong>Reveal answer</strong></summary>
-<p><strong>C. Duck can name a bird or describe an action.</strong> In one reading, her duck is a noun phrase. In the other, her is the person I saw lower her head. A translator needs context to choose.</p>
-</details><h3>4 · Localization</h3>
-<p>A Hindi app asks “क्या आप बदलाव सहेजना चाहते हैं?” Which English prompt fits a compact dialog?</p>
-<p>A. Changes saved.<br>B. Save changes?<br>C. Discard changes?</p>
-<details><summary><strong>Reveal answer</strong></summary>
-<p><strong>B. Save changes?</strong> “Save changes?” keeps the decision open. The first option reports a completed action and the last reverses the intended action.</p>
+
+---
+
+<div align="center">
+
+### ✨ My Work in Numbers
+
+| 🎙️ 50+ | 📚 190+ | 🗂️ 50+ | 🌏 6 |
+|:---:|:---:|:---:|:---:|
+| Hours of linguistic fieldwork | Reference texts catalogued | Archival items digitised | Languages studied or spoken |
+
+</div>
+
+---
+
+<a name="expertise"></a>
+
+## 🎯 Areas of Expertise
+
+<details open>
+<summary><strong>🟣 Computational Linguistics & NLP</strong></summary>
+
+<br>
+
+- Natural Language Processing
+- Computational Morphology
+- Machine Translation Evaluation
+- Corpus Construction and Analysis
+- Text Processing
+- Linguistic Data Annotation
+- Rule-Based Language Processing
+- Semantic Similarity Analysis
+
+**Applications:** Translation evaluation, language modelling, morphological analysis and multilingual language data.
+
 </details>
+
+<details>
+<summary><strong>🔵 Translation & Localization</strong></summary>
+
+<br>
+
+- Hindi–English Translation
+- Literary Translation
+- Semantic Equivalence
+- Cultural Adaptation
+- Terminology Research
+- Proofreading and Editing
+- Translation Quality Assessment
+- Multilingual Content Adaptation
+
+**Applications:** Literary texts, educational resources, digital content and multilingual communication.
+
+</details>
+
+<details>
+<summary><strong>🟢 Linguistic Research & Documentation</strong></summary>
+
+<br>
+
+- Field Linguistics
+- Language Documentation
+- IPA Transcription
+- Acoustic Analysis
+- Phonological Analysis
+- Morphological Analysis
+- Research Methodology
+- Structured Data Collection
+
+**Applications:** Language preservation, linguistic research and corpus development.
+
+</details>
+
+<details>
+<summary><strong>🟠 Language Teaching & Content Development</strong></summary>
+
+<br>
+
+- German A1–A2 Instruction
+- Educational Resource Development
+- Grammar and Vocabulary Instruction
+- Lesson Planning
+- Learner Assessment
+- Japanese Cultural Awareness
+- Content Writing
+- Intercultural Communication
+
+</details>
+
+<details>
+<summary><strong>🔴 Administration & Information Management</strong></summary>
+
+<br>
+
+- Academic Coordination
+- Document Management
+- Archival Documentation
+- Digital Record-Keeping
+- Information Retrieval
+- Quality Control
+- Stakeholder Communication
+- Administrative Support
+
+</details>
+
+---
+
+<a name="projects"></a>
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+*Explore my academic research, computational projects and translation work.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 01 / Machine Translation
+
+![NLP](https://img.shields.io/badge/NLP-8B5CF6?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Research](https://img.shields.io/badge/Research-EC4899?style=flat-square)
+
+**Comparative Analysis of Human and Machine Translation**
+
+🏛️ University of Mumbai  
+📅 January 2024 – April 2025
+
+How effectively can machine translation preserve meaning, style and contextual accuracy across different genres?
+
+<details>
+<summary><strong>🔍 Explore project</strong></summary>
+
+<br>
+
+**Research Objectives**
+
+- Compare human and machine translations.
+- Examine semantic equivalence.
+- Investigate stylistic preservation.
+- Evaluate translation quality.
+
+**Methodology**
+
+- Parallel textual data
+- Python-based evaluation
+- METEOR
+- BERTScore
+- Qualitative linguistic analysis
+
+**Text Categories**
+
+- Literary
+- Legal and political
+- Conversational
+
+</details>
+
+<br>
+
+<a href="https://docs.google.com/document/d/1dx31dwRaz05W4v9CDcatbkSxkVIHNpp1Gx-IeevGCpc/edit?usp=sharing">
+<img src="https://img.shields.io/badge/READ_RESEARCH-7C3AED?style=for-the-badge&logo=googledocs&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ 02 / Language Documentation
+
+![Fieldwork](https://img.shields.io/badge/Fieldwork-059669?style=flat-square)
+![ELAN](https://img.shields.io/badge/ELAN-0D9488?style=flat-square)
+![Praat](https://img.shields.io/badge/Praat-DB2777?style=flat-square)
+
+**Phonological and Morphological Analysis of Ujoni Assamese**
+
+🏛️ University of Mumbai  
+📅 July 2024 – December 2024
+
+How do sound patterns and morphological structures interact in Ujoni Assamese?
+
+<details>
+<summary><strong>🔍 Explore project</strong></summary>
+
+<br>
+
+**Research Objectives**
+
+- Document linguistic structures.
+- Examine phonological patterns.
+- Analyse morphological processes.
+- Investigate morphophonemic variation.
+
+**Methodology**
+
+- 50+ hours of fieldwork
+- IPA transcription
+- ELAN annotation
+- Praat acoustic analysis
+- Structured linguistic documentation
+
+**Research Areas**
+
+- Phonetics
+- Phonology
+- Morphology
+- Language preservation
+
+</details>
+
+<br>
+
+<a href="https://docs.google.com/document/d/1u8j_PUA0JItv93jWMX2vnDbP1lLcfEfsAkBg-LBsjtQ/edit?usp=sharing">
+<img src="https://img.shields.io/badge/READ_RESEARCH-059669?style=for-the-badge&logo=googledocs&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 03 / Computational Morphology
+
+![Marathi](https://img.shields.io/badge/Marathi-F97316?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Morphology](https://img.shields.io/badge/Morphology-D97706?style=flat-square)
+
+**Rule-Based Marathi Morphological Analyzer**
+
+🏛️ University of Mumbai  
+📅 March 2024 – April 2024
+
+How can Marathi grammatical rules be represented computationally?
+
+<details>
+<summary><strong>🔍 Explore project</strong></summary>
+
+<br>
+
+**Key Contributions**
+
+- Developed rule-based morphological functions.
+- Implemented suffix mapping.
+- Created noun pluralization functions.
+- Developed verb conjugation functions.
+- Tested dictionary-based transformations.
+
+**Illustrative Examples**
+
+| Singular | Plural |
+|---|---|
+| मुलगा | मुलगे |
+| पुस्तक | पुस्तके |
+| मुलगी | मुली |
+| घर | घरे |
+
+**Technology**
+
+Python, dictionaries, conditional logic and linguistic rules.
+
+</details>
+
+<br>
+
+<a href="#lab">
+<img src="https://img.shields.io/badge/TRY_AN_EXAMPLE-F97316?style=for-the-badge"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📖 04 / Literary Translation
+
+![Hindi](https://img.shields.io/badge/Hindi-E11D48?style=flat-square)
+![English](https://img.shields.io/badge/English-2563EB?style=flat-square)
+![Semantics](https://img.shields.io/badge/Semantics-DB2777?style=flat-square)
+
+**Our Source of Inspiration — Hindi to English**
+
+🏛️ IGNOU  
+📅 June 2022 – April 2023
+
+How can literary translation preserve cultural meaning and narrative voice?
+
+<details>
+<summary><strong>🔍 Explore project</strong></summary>
+
+<br>
+
+**Source Author**
+
+Rajkumar Yadav ‘Saras’
+
+**Key Contributions**
+
+- Translated selected literary passages.
+- Examined contextual meanings.
+- Applied translation equivalence strategies.
+- Reviewed culturally specific expressions.
+- Refined stylistic consistency.
+- Improved readability and coherence.
+
+**Research Areas**
+
+- Translation Studies
+- Semantics
+- Cultural Adaptation
+- Literary Analysis
+
+</details>
+
+<br>
+
+<a href="#lab">
+<img src="https://img.shields.io/badge/TRY_AN_EXAMPLE-DB2777?style=for-the-badge"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔬 Research Workflow
+
+```mermaid
+flowchart TD
+    A["Research Question"] --> B["Data Collection"]
+    B --> C{"Type of Data"}
+    C --> D["Speech Recordings"]
+    C --> E["Written Corpora"]
+    D --> F["IPA · ELAN · Praat"]
+    E --> G["Python · NLP"]
+    F --> H["Linguistic Analysis"]
+    G --> H
+    H --> I["Evaluation & Interpretation"]
+    I --> J["Research Documentation"]
+
+    style A fill:#7C3AED,color:#fff
+    style B fill:#2563EB,color:#fff
+    style C fill:#DB2777,color:#fff
+    style D fill:#059669,color:#fff
+    style E fill:#0891B2,color:#fff
+    style F fill:#0F766E,color:#fff
+    style G fill:#4338CA,color:#fff
+    style H fill:#9333EA,color:#fff
+    style I fill:#C2410C,color:#fff
+    style J fill:#BE185D,color:#fff
+```
+
+<div align="right">
+
+[⬆ Back to top](#about)
+
+</div>
+
+---
+
 <a name="languages"></a>
-<h2>Six languages</h2>
-<table><tr><th>Language</th><th>Experience and qualifications</th></tr><tr><td><strong>Marathi</strong></td><td>Native · Marathi morphology research</td></tr><tr><td><strong>Hindi</strong></td><td>Fluent · Rashtrabhasha Ratna · Hindi–English translation</td></tr><tr><td><strong>English</strong></td><td>Fluent · EF SET 72/100</td></tr><tr><td><strong>German</strong></td><td>B1 level · Goethe B1 writing 71/100 and speaking 64/100 · Studying B2</td></tr><tr><td><strong>Japanese</strong></td><td>Japanese NAT-TEST Q3</td></tr><tr><td><strong>Mandarin Chinese</strong></td><td>HSK 2</td></tr></table>
-<a name="background"></a>
-<h2>Experience and education</h2>
-<details><summary><strong>Teaching, writing and coordination</strong></summary>
-<p><strong>German tutor · Freelance (2026)</strong><br>I taught A1–A2 German, designed lessons and assignments, and adapted practice to each learner’s progress.</p>
-<p><strong>Japanese language and culture · Yuva Intern (2025)</strong><br>I created introductory language and culture materials for beginners.</p>
-<p><strong>Content writer · Marpu Foundation and INAMIGOS Foundation (2025)</strong><br>I researched social campaigns and adapted information from multiple sources for public audiences.</p>
-<p><strong>Student coordinator · University of Mumbai (2024)</strong><br>I tracked weekly submissions, kept participant records and coordinated follow-ups between faculty and students.</p>
+
+## 🌍 Languages
+
+<div align="center">
+
+![English](https://img.shields.io/badge/English-2563EB?style=for-the-badge)
+![German](https://img.shields.io/badge/Deutsch-7C3AED?style=for-the-badge)
+![Japanese](https://img.shields.io/badge/日本語-E11D48?style=for-the-badge)
+![Hindi](https://img.shields.io/badge/हिन्दी-F97316?style=for-the-badge)
+![Marathi](https://img.shields.io/badge/मराठी-059669?style=for-the-badge)
+![Chinese](https://img.shields.io/badge/中文-DC2626?style=for-the-badge)
+
+</div>
+
+| Language | Proficiency | Qualification |
+|:---|:---|:---|
+| 🇮🇳 Marathi | Native | Academic and professional use |
+| 🇮🇳 Hindi | Fluent | Rashtrabhasha Ratna |
+| 🇬🇧 English | Fluent | EF SET 72/100 |
+| 🇩🇪 German | B1 · B2 in progress | Goethe-Institut |
+| 🇯🇵 Japanese | Intermediate | NAT-TEST Q3 |
+| 🇨🇳 Mandarin Chinese | Elementary | HSK 2 |
+
+<details>
+<summary><strong>🇩🇪 German Language Qualifications</strong></summary>
+
+<br>
+
+| Examination | Result |
+|---|---:|
+| Goethe-Zertifikat A1 | 86% |
+| Goethe-Zertifikat A2 | 76% |
+| Goethe B1 Schreiben | 71/100 |
+| Goethe B1 Sprechen | 64/100 |
+| B2 | In progress |
+
+**Teaching Experience:** A1–A2 German
+
 </details>
-<details><summary><strong>Archives, accessibility and documentation</strong></summary>
-<p><strong>Education facility intern · Link India Facility Services (2024)</strong><br>I reviewed documentation quality, digitised records and helped adapt multilingual training materials.</p>
-<p><strong>Archive and library intern · Maritime History Society (2023)</strong><br>I catalogued 190+ reference texts and digitised 50+ archival items. I also led museum tours and described exhibits for visitors with visual impairments.</p>
+
+<details>
+<summary><strong>🇯🇵 Japanese Language & Culture</strong></summary>
+
+<br>
+
+- Japanese NAT-TEST Q3
+- Windows into Japan — The Japan Foundation
+- Japanese Language and Cultural Ambassador Internship
+- Beginner-level educational material development
+- Intercultural communication
+
 </details>
-<details><summary><strong>Education and language training</strong></summary>
-<ul><li>German A1–B2 coursework · Goethe-Institut Mumbai · 2026</li><li>MA English Language and Literature · IGNOU · 2026</li><li>MA Linguistics · University of Mumbai · 2025</li><li>Postgraduate Diploma in Hindi–English Translation · IGNOU · 2023</li><li>BA Political Science and History · B.K. Birla College · 2022</li></ul>
+
+<details>
+<summary><strong>🇮🇳 Indian Languages & Scripts</strong></summary>
+
+<br>
+
+- Marathi — Native language
+- Hindi — Advanced proficiency
+- Assamese — Academic linguistic research
+- Devanagari — Reading and writing
+- Modi Script — Advanced training
+- IPA — Phonetic transcription
+
 </details>
-<details><summary><strong>Publications, recognition and workshops</strong></summary>
-<p>I wrote about Mumbai civic issues for <em>Newsband</em> and placed second in a Modi script training course. My additional training includes language documentation at IIT Indore, machine translation through Karlsruhe Institute of Technology and a forensic linguistics workshop at National Forensic Sciences University.</p>
-</details><h2>Tools and methods</h2>
-<p><strong>Language technology</strong> · Python, METEOR, BERTScore, corpus analysis<br><strong>Speech research</strong> · ELAN, Praat, IPA transcription and annotation<br><strong>Language services</strong> · Localization, terminology research, proofreading and teaching</p>
-<hr>
-<p align="center"><strong>Have a translation, teaching or language data project in mind?</strong></p>
-<p align="center"><a href="https://sites.google.com/view/kadavdivya/home">Full portfolio ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/divyakadav">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="mailto:kadavdivya@gmail.com">kadavdivya@gmail.com</a></p>
-<p align="center"><a href="#top">Back to top ↑</a></p>
+
+---
+
+<a name="toolkit"></a>
+
+## 🛠️ Technical Toolkit
+
+### 🟣 Programming & Text Processing
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Regex](https://img.shields.io/badge/Regex-6366F1?style=for-the-badge)
+
+### 🔵 NLP & Machine Translation
+
+![NLP](https://img.shields.io/badge/NLP-2563EB?style=for-the-badge)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-0284C7?style=for-the-badge)
+![METEOR](https://img.shields.io/badge/METEOR-7C3AED?style=for-the-badge)
+![BERTScore](https://img.shields.io/badge/BERTScore-DB2777?style=for-the-badge)
+
+### 🟢 Linguistic Research
+
+![ELAN](https://img.shields.io/badge/ELAN-059669?style=for-the-badge)
+![Praat](https://img.shields.io/badge/Praat-0D9488?style=for-the-badge)
+![IPA](https://img.shields.io/badge/IPA-0891B2?style=for-the-badge)
+![Corpus](https://img.shields.io/badge/Corpus_Analysis-16A34A?style=for-the-badge)
+![Annotation](https://img.shields.io/badge/Annotation-047857?style=for-the-badge)
+
+### 🟠 Translation & Localization
+
+![Trados](https://img.shields.io/badge/Trados_Studio-0A66C2?style=for-the-badge)
+![CAT](https://img.shields.io/badge/CAT_Tools-F97316?style=for-the-badge)
+![Localization](https://img.shields.io/badge/Localization-EA580C?style=for-the-badge)
+![Terminology](https://img.shields.io/badge/Terminology-D97706?style=for-the-badge)
+![Proofreading](https://img.shields.io/badge/Proofreading-DC2626?style=for-the-badge)
+
+### 🔴 Documentation & Productivity
+
+![Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Word](https://img.shields.io/badge/Word-2B579A?style=for-the-badge)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+
+### ⚫ Development & Version Control
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-334155?style=for-the-badge&logo=markdown&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+---
+
+<a name="experience"></a>
+
+## 💼 Professional Experience
+
+*Expand each position to explore my responsibilities.*
+
+<details open>
+<summary><strong>🇩🇪 German Language Tutor | Freelance | 2026</strong></summary>
+
+<br>
+
+**May 2026 – September 2026 · Remote**
+
+- Delivered structured A1–A2 German lessons.
+- Developed grammar and vocabulary resources.
+- Prepared assignments and learning materials.
+- Monitored individual learner progress.
+- Adapted instruction to different learning needs.
+- Managed teaching schedules and assignments.
+
+`German` `Teaching` `Communication` `Lesson Planning`
+
+</details>
+
+<details>
+<summary><strong>🇯🇵 Japanese Language & Cultural Ambassador | Yuva Intern | 2025</strong></summary>
+
+<br>
+
+- Developed introductory Japanese learning materials.
+- Created cultural awareness resources.
+- Supported digital engagement initiatives.
+- Promoted intercultural understanding.
+
+`Japanese` `Cultural Communication` `Education`
+
+</details>
+
+<details>
+<summary><strong>✍️ Content Writer | Marpu & INAMIGOS Foundations | 2025</strong></summary>
+
+<br>
+
+- Researched social and community issues.
+- Developed structured campaign content.
+- Synthesised information from multiple sources.
+- Adapted content to different audiences.
+
+`Research` `Writing` `Editing` `Communication`
+
+</details>
+
+<details>
+<summary><strong>🎓 Student Coordinator | University of Mumbai | 2024</strong></summary>
+
+<br>
+
+- Coordinated student and faculty communication.
+- Maintained participant records.
+- Tracked weekly submissions.
+- Managed deadlines and follow-ups.
+- Assisted with academic programme reporting.
+
+`Administration` `Coordination` `Documentation`
+
+</details>
+
+<details>
+<summary><strong>🏢 Education Facility Intern | Link India Facility Services | 2024</strong></summary>
+
+<br>
+
+- Conducted quality assurance evaluations.
+- Supported document digitisation.
+- Developed multilingual training materials.
+- Assisted with localized content adaptation.
+
+`Quality Assurance` `Localization` `Documentation`
+
+</details>
+
+<details>
+<summary><strong>⚓ Archive & Library Intern | Maritime History Society | 2023</strong></summary>
+
+<br>
+
+**January 2023 – March 2023 · Mumbai**
+
+- Catalogued 190+ reference texts.
+- Digitised 50+ archival materials.
+- Maintained searchable documentation.
+- Supported information retrieval.
+- Conducted guided museum tours.
+- Provided accessible descriptions for visually impaired visitors.
+
+`Archives` `History` `Accessibility` `Information Management`
+
+</details>
+
+---
+
+<a name="education"></a>
+
+## 🎓 Education
+
+| Year | Qualification | Institution |
+|:---:|:---|:---|
+| 2026 | German Language Studies A1–B2 | Goethe-Institut Mumbai |
+| 2026 | M.A. English Language and Literature | IGNOU |
+| 2025 | M.A. Linguistics | University of Mumbai |
+| 2023 | PG Diploma in Hindi–English Translation | IGNOU |
+| 2022 | B.A. Political Science and History | B.K. Birla College |
+
+<details>
+<summary><strong>📚 Explore my interdisciplinary academic background</strong></summary>
+
+<br>
+
+| Discipline | Academic Focus |
+|---|---|
+| Linguistics | Language structure and meaning |
+| English Literature | Literary analysis and interpretation |
+| Translation Studies | Equivalence and cultural adaptation |
+| Political Science | Governance and international relations |
+| History | Historical research and documentation |
+| German | Language acquisition and communication |
+| Japanese | Language and intercultural understanding |
+
+</details>
+
+---
+
+<a name="certifications"></a>
+
+## 🏆 Certifications & Achievements
+
+<details>
+<summary><strong>🌍 Language Certifications</strong></summary>
+
+<br>
+
+| Qualification | Institution | Year |
+|---|---|---|
+| Goethe B1 Schreiben & Sprechen | Goethe-Institut | 2026 |
+| Goethe-Zertifikat A2 | Goethe-Institut | 2026 |
+| Goethe-Zertifikat A1 | Goethe-Institut | 2026 |
+| Japanese NAT-TEST Q3 | NAT-TEST | 2025 |
+| HSK Level 2 | University of Mumbai | 2025 |
+| EF SET English 72/100 | EF SET | 2025 |
+| Rashtrabhasha Ratna | Rashtrabhasha Prachar Samiti | 2025 |
+| Windows into Japan | The Japan Foundation | 2022 |
+
+</details>
+
+<details>
+<summary><strong>🧠 Linguistics & Translation Certifications</strong></summary>
+
+<br>
+
+- **Forensic Linguistics Workshop** — National Forensic Sciences University
+- **Machine Translation** — Karlsruhe Institute of Technology
+- **Computational Linguistics: Basics** — Udemy
+- **Language Documentation: Techniques and Technologies** — IIT Indore
+- **Phonetics and Phonology** — University of Mumbai
+- **International Organizations for Interpreters** — University of Geneva
+- **Advanced Modi Script** — Uttar Konkan Lipi Mandal
+
+</details>
+
+<details>
+<summary><strong>💻 Technology & Digital Certifications</strong></summary>
+
+<br>
+
+- Python — SmartByte Computer Education
+- Cyber Security — SmartByte Computer Education
+- Maharashtra State Certificate in Information Technology (MS-CIT)
+
+| Typing Language | Speed |
+|---|---:|
+| English | 40 WPM |
+| Marathi | 30 WPM |
+| Hindi | 30 WPM |
+
+</details>
+
+<details>
+<summary><strong>🏅 Publications & Recognition</strong></summary>
+
+<br>
+
+### 📰 Newspaper Contributor — Newsband
+
+Published articles addressing local civic and community issues in Mumbai.
+
+### 🥈 Second Rank — Modi Lipi Training
+
+Secured second rank in a Modi script training course, with the achievement featured in *Samaan Bharat*.
+
+</details>
+
+---
+
+<a name="lab"></a>
+
+## 🧩 Interactive Language Lab
+
+<div align="center">
+
+### Think like a linguist!
+
+Choose your answer and expand the solution to check your understanding.
+
+</div>
+
+### 🇩🇪 Challenge 01 · German Syntax
+
+Which sentence is grammatically correct?
+
+- **A.** Morgen ich habe Zeit.
+- **B.** Morgen habe ich Zeit.
+- **C.** Morgen habe Zeit ich.
+
+<details>
+<summary>🔓 Reveal Answer</summary>
+
+<br>
+
+✅ **B. Morgen habe ich Zeit.**
+
+German declarative main clauses generally follow the verb-second rule.
+
+| Position 1 | Finite Verb | Subject | Remaining Element |
+|---|---|---|---|
+| Morgen | habe | ich | Zeit. |
+
+The finite verb occupies the second position even when the sentence begins with an adverb.
+
+</details>
+
+---
+
+### 🇯🇵 Challenge 02 · Japanese Particles
+
+Choose the particle that marks the destination.
+
+**私は学校 ___ 行きます。**
+
+- **A.** を
+- **B.** で
+- **C.** に
+
+<details>
+<summary>🔓 Reveal Answer</summary>
+
+<br>
+
+✅ **C. に**
+
+私は学校に行きます。
+
+*Watashi wa gakkō ni ikimasu.*
+
+"I go to school."
+
+The particle に marks the destination of movement in this sentence.
+
+</details>
+
+---
+
+### 🇮🇳 Challenge 03 · Marathi Morphology
+
+Which is the direct plural of **पुस्तक**?
+
+- **A.** पुस्तके
+- **B.** पुस्तकात
+- **C.** पुस्तकाचे
+
+<details>
+<summary>🔓 Reveal Answer</summary>
+
+<br>
+
+✅ **A. पुस्तके**
+
+| Singular | Plural |
+|---|---|
+| पुस्तक | पुस्तके |
+| घर | घरे |
+| मुलगा | मुलगे |
+| मुलगी | मुली |
+
+Different noun classes follow different morphological patterns.
+
+</details>
+
+---
+
+### 🧠 Challenge 04 · Semantics
+
+Consider the sentence:
+
+> I saw her duck.
+
+How many common interpretations does this sentence have?
+
+- **A.** One
+- **B.** Two
+- **C.** None
+
+<details>
+<summary>🔓 Reveal Answer</summary>
+
+<br>
+
+✅ **B. Two**
+
+**Interpretation 1**
+
+I saw the duck belonging to her.
+
+**Interpretation 2**
+
+I saw her lower her head.
+
+The ambiguity arises because *duck* can function as a noun or a verb, and the sentence permits two syntactic structures.
+
+</details>
+
+---
+
+### 🌐 Challenge 05 · Localization
+
+A Hindi application displays:
+
+**क्या आप बदलाव सहेजना चाहते हैं?**
+
+Which English prompt is most suitable for a compact confirmation dialog?
+
+- **A.** Changes saved.
+- **B.** Save changes?
+- **C.** Discard changes?
+
+<details>
+<summary>🔓 Reveal Answer</summary>
+
+<br>
+
+✅ **B. Save changes?**
+
+The translation preserves the intended action while remaining concise and suitable for a user interface.
+
+</details>
+
+---
+
+### 🤖 Challenge 06 · NLP
+
+Which evaluation metric uses contextual embeddings to compare candidate and reference texts?
+
+- **A.** BLEU
+- **B.** Word Error Rate
+- **C.** BERTScore
+
+<details>
+<summary>🔓 Reveal Answer</summary>
+
+<br>
+
+✅ **C. BERTScore**
+
+BERTScore compares contextual token representations to estimate semantic similarity between texts.
+
+| Metric | Main Approach |
+|---|---|
+| BLEU | Modified n-gram precision |
+| METEOR | Alignment-based matching |
+| BERTScore | Contextual embeddings |
+| WER | Word-level edit errors |
+
+</details>
+
+---
+
+<details>
+<summary><strong>🏆 Finished? Check your score!</strong></summary>
+
+<br>
+
+| Correct Answers | Result |
+|:---:|:---|
+| 6/6 | 🏆 Language Detective |
+| 5/6 | 🥇 Linguistic Explorer |
+| 4/6 | 🥈 Language Enthusiast |
+| 3/6 | 🥉 Curious Learner |
+| 0–2/6 | 🌱 Keep exploring! |
+
+</details>
+
+---
+
+## 🧬 Inside a Linguist's Mind
+
+```mermaid
+mindmap
+  root((Language))
+    Structure
+      Phonetics
+      Phonology
+      Morphology
+      Syntax
+    Meaning
+      Semantics
+      Pragmatics
+      Discourse
+    Technology
+      NLP
+      Machine Translation
+      Language Models
+    Society
+      Culture
+      Multilingualism
+      Sociolinguistics
+    Cognition
+      Acquisition
+      Psycholinguistics
+      Language Processing
+```
+
+---
+
+## 🎯 Currently Exploring
+
+- 🧠 Computational modelling of natural language
+- 🤖 Large language models and multilingual NLP
+- 🔍 Forensic linguistics and authorship studies
+- 🇩🇪 Advanced German language proficiency
+- 🇯🇵 Japanese language development
+- 📊 Corpus-based language analysis
+- 🌐 Translation quality and localization
+- 🗣️ Speech recognition and language processing
+- 📚 Low-resource language documentation
+
+---
+
+## 🤝 Areas for Collaboration
+
+| Area | Potential Collaboration |
+|---|---|
+| 🧠 Computational Linguistics | Language processing and linguistic datasets |
+| 🤖 Artificial Intelligence | Multilingual evaluation and annotation |
+| 🌐 Localization | Translation review and cultural adaptation |
+| 📚 Research | Corpus development and documentation |
+| 🎓 Education | German learning resources and lesson materials |
+| ✍️ Content | Multilingual educational and editorial content |
+| 🏛️ Documentation | Archival research and information management |
+
+---
+
+<a name="contact"></a>
+
+<div align="center">
+
+## 📬 Let's Connect
+
+I'm interested in opportunities involving languages, research, translation, education and technology.
+
+<br>
+
+<a href="mailto:kadavdivya@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-kadavdivya%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/divyakadav">
+<img src="https://img.shields.io/badge/LinkedIn-Divya_Kadav-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://sites.google.com/view/kadavdivya/home">
+<img src="https://img.shields.io/badge/Explore_My-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br><br>
+
+---
+
+### 言語 &nbsp; • &nbsp; Sprache &nbsp; • &nbsp; भाषा &nbsp; • &nbsp; Language &nbsp; • &nbsp; 语言
+
+*Exploring how language works, how meaning travels and how technology connects people.*
+
+<br>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=20&duration=2500&pause=1000&color=EC4899&center=true&vCenter=true&width=800&lines=Thank+you+for+visiting+my+portfolio!;Vielen+Dank+für+Ihren+Besuch!;ご覧いただきありがとうございます！;धन्यवाद!;谢谢!)](https://git.io/typing-svg)
+
+<br>
+
+[⬆ Back to Top](#about)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,30:312E81,65:7C3AED,100:EC4899&height=120&section=footer"/>
+
+</div>
